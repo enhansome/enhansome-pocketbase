@@ -15,8 +15,8 @@
             "id": 551224363,
             "language": "TypeScript",
             "license": null,
-            "last_commit": "2026-11-27T21:40:17Z",
-            "open_issues": 8,
+            "last_commit": "2026-11-29T10:26:41Z",
+            "open_issues": 6,
             "owner": "patmood",
             "repo": "pocketbase-typegen",
             "stars": 832,
@@ -553,7 +553,7 @@
             "open_issues": 0,
             "owner": "Egor-S",
             "repo": "pocketbase-sveltekit-static",
-            "stars": 49,
+            "stars": 50,
             "topics": [
               "authorization",
               "pocketbase",
@@ -843,7 +843,7 @@
             "open_issues": 1,
             "owner": "pocketbase",
             "repo": "pocketbase",
-            "stars": 61591,
+            "stars": 61602,
             "topics": [
               "authentication",
               "backend",
@@ -869,7 +869,7 @@
             "open_issues": 1,
             "owner": "pocketbase",
             "repo": "pocketbase",
-            "stars": 61591,
+            "stars": 61602,
             "topics": [
               "authentication",
               "backend",
@@ -895,7 +895,7 @@
             "open_issues": 0,
             "owner": "coollabsio",
             "repo": "pocketbase",
-            "stars": 89,
+            "stars": 90,
             "topics": [
               "docker",
               "pocketbase"
@@ -1440,7 +1440,7 @@
             "open_issues": 3,
             "owner": "seriousm4x",
             "repo": "UpSnap",
-            "stars": 6466,
+            "stars": 6469,
             "topics": [
               "golang",
               "pocketbase",
@@ -1467,7 +1467,7 @@
             "open_issues": 91,
             "owner": "operacle",
             "repo": "checkcle",
-            "stars": 3331,
+            "stars": 3333,
             "topics": [
               "alternative",
               "api",
@@ -1530,7 +1530,7 @@
             "id": 952953389,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T08:30:50Z",
+            "last_commit": "2026-11-29T13:51:21Z",
             "open_issues": 15,
             "owner": "cially",
             "repo": "cially",
@@ -1565,7 +1565,7 @@
             "id": 935681443,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T21:19:40Z",
+            "last_commit": "2026-11-29T17:37:40Z",
             "open_issues": 18,
             "owner": "rubenbe",
             "repo": "opensoho",
@@ -1678,25 +1678,28 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Self-hostable personal profile and portfolio platform on PocketBase and Svelte. The open-source core behind Facet Cloud.",
+            "description": "Open-source, self-hosted personal website and portfolio builder for Docker and Unraid. Publish your projects, résumé, and talks with views for different audiences. Managed hosting and paid courses at get-facet.com.",
             "homepage": "https://get-facet.com",
             "id": 1125534813,
             "language": "Svelte",
             "license": "MIT",
-            "last_commit": "2026-11-16T23:25:52Z",
+            "last_commit": "2026-11-29T00:15:01Z",
             "open_issues": 0,
             "owner": "jesposito",
             "repo": "Facet",
             "stars": 22,
             "topics": [
+              "docker",
               "go",
               "personal-website",
               "pocketbase",
               "portfolio",
+              "portfolio-website",
               "self-hosted",
               "sqlite",
               "svelte",
-              "sveltekit"
+              "sveltekit",
+              "unraid"
             ]
           },
           "first_seen": "2026-10-14T14:27:23.274Z"
@@ -1761,7 +1764,7 @@
             "id": 1414221040,
             "language": "TypeScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T14:36:12Z",
+            "last_commit": "2026-11-29T17:00:15Z",
             "open_issues": 0,
             "owner": "border-radius",
             "repo": "chirkle",
@@ -1803,8 +1806,8 @@
             "id": 133960287,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T13:05:40Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-29T12:31:34Z",
+            "open_issues": 2,
             "owner": "secanis",
             "repo": "stjorna",
             "stars": 4,
@@ -1983,7 +1986,7 @@
             "open_issues": 2,
             "owner": "bscott",
             "repo": "pocketbase-litestream",
-            "stars": 82,
+            "stars": 81,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:51.192Z"
@@ -2402,7 +2405,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:28:25.477Z",
+    "last_updated": "2026-11-29T17:39:17.965Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of PocketBase community resources.",
@@ -2414,7 +2417,7 @@
       "open_issues": 0,
       "owner": "benallfree",
       "repo": "awesome-pocketbase",
-      "stars": 1214,
+      "stars": 1213,
       "topics": [
         "awesome",
         "awesome-list",
