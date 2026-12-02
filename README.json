@@ -74,7 +74,7 @@
             "open_issues": 16,
             "owner": "vaphes",
             "repo": "pocketbase",
-            "stars": 548,
+            "stars": 549,
             "topics": [
               "client",
               "database",
@@ -125,7 +125,7 @@
             "id": 582984879,
             "language": "Svelte",
             "license": "MIT",
-            "last_commit": "2026-11-30T12:37:34Z",
+            "last_commit": "2026-12-01T00:30:16Z",
             "open_issues": 16,
             "owner": "jianyuan",
             "repo": "pocketbase-sveltekit-auth",
@@ -843,7 +843,7 @@
             "open_issues": 1,
             "owner": "pocketbase",
             "repo": "pocketbase",
-            "stars": 61607,
+            "stars": 61619,
             "topics": [
               "authentication",
               "backend",
@@ -869,7 +869,7 @@
             "open_issues": 1,
             "owner": "pocketbase",
             "repo": "pocketbase",
-            "stars": 61607,
+            "stars": 61619,
             "topics": [
               "authentication",
               "backend",
@@ -895,7 +895,7 @@
             "open_issues": 0,
             "owner": "coollabsio",
             "repo": "pocketbase",
-            "stars": 90,
+            "stars": 91,
             "topics": [
               "docker",
               "pocketbase"
@@ -1070,8 +1070,8 @@
             "id": 861250895,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-14T14:02:10Z",
-            "open_issues": 12,
+            "last_commit": "2026-12-01T03:41:05Z",
+            "open_issues": 13,
             "owner": "pawcoding",
             "repo": "astro-loader-pocketbase",
             "stars": 63,
@@ -1244,7 +1244,7 @@
             "open_issues": 39,
             "owner": "maxpert",
             "repo": "marmot",
-            "stars": 2834,
+            "stars": 2835,
             "topics": [
               "database",
               "distributed",
@@ -1467,7 +1467,7 @@
             "open_issues": 91,
             "owner": "operacle",
             "repo": "checkcle",
-            "stars": 3332,
+            "stars": 3334,
             "topics": [
               "alternative",
               "api",
@@ -1502,11 +1502,11 @@
             "id": 1078705333,
             "language": "TypeScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-04T12:58:17Z",
+            "last_commit": "2026-12-01T21:55:54Z",
             "open_issues": 40,
             "owner": "andreasmolnardev",
             "repo": "dashwise",
-            "stars": 469,
+            "stars": 471,
             "topics": [
               "bookmarks",
               "dashwise",
@@ -1530,7 +1530,7 @@
             "id": 952953389,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T12:39:54Z",
+            "last_commit": "2026-12-02T06:27:49Z",
             "open_issues": 15,
             "owner": "cially",
             "repo": "cially",
@@ -1764,7 +1764,7 @@
             "id": 1414221040,
             "language": "TypeScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-29T20:24:48Z",
+            "last_commit": "2026-12-01T21:15:19Z",
             "open_issues": 0,
             "owner": "border-radius",
             "repo": "chirkle",
@@ -1806,7 +1806,7 @@
             "id": 133960287,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T12:31:34Z",
+            "last_commit": "2026-12-01T23:54:34Z",
             "open_issues": 2,
             "owner": "secanis",
             "repo": "stjorna",
@@ -2405,7 +2405,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T22:20:42.959Z",
+    "last_updated": "2026-12-02T06:46:42.992Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of PocketBase community resources.",
