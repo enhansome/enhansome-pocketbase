@@ -47,12 +47,12 @@ PocketBase moved its repositories from GitHub to [ganigeorgiev.com](https://gani
 * [PocketBase Docker](https://github.com/muchobien/pocketbase-docker) ⭐ 574 | 🐛 1 | 🌐 Shell | 📅 2026-11-16 - Docker setup supporting multiple architectures and automatically updated with PocketBase releases. ![GitHub Repo stars](https://img.shields.io/github/stars/muchobien/pocketbase-docker)
 * [Python SDK](https://github.com/vaphes/pocketbase) ⭐ 549 | 🐛 16 | 🌐 Python | 📅 2026-05-20 - PocketBase client in Python. ![GitHub Repo stars](https://img.shields.io/github/stars/vaphes/pocketbase)
 * [SvelteKit Starter](https://github.com/spinspire/pocketbase-sveltekit-starter) ⭐ 509 | 🐛 3 | 🌐 Svelte | 📅 2026-08-22 - A starter-kit showing how to use customized PocketBase as a backend to SvelteKit frontend. ![GitHub Repo stars](https://img.shields.io/github/stars/spinspire/pocketbase-sveltekit-starter)
-* [SvelteKit PocketBase Auth](https://github.com/jianyuan/pocketbase-sveltekit-auth) ⭐ 234 | 🐛 16 | 🌐 Svelte | 📅 2026-12-01 - Demo login and registration pages with examples. ![GitHub Repo stars](https://img.shields.io/github/stars/jianyuan/pocketbase-sveltekit-auth)
+* [SvelteKit PocketBase Auth](https://github.com/jianyuan/pocketbase-sveltekit-auth) ⭐ 234 | 🐛 16 | 🌐 Svelte | 📅 2026-12-02 - Demo login and registration pages with examples. ![GitHub Repo stars](https://img.shields.io/github/stars/jianyuan/pocketbase-sveltekit-auth)
 * [PocketBase+Stripe](https://github.com/mrwyndham/pocketbase-stripe) ⭐ 226 | 🐛 1 | 🌐 Go | 📅 2026-10-20 - Go extended PocketBase for Stripe subscription integration. ![GitHub Repo stars](https://img.shields.io/github/stars/mrwyndham/pocketbase-stripe)
-* [pocketbase-mcp](https://github.com/mrwyndham/pocketbase-mcp) ⭐ 156 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-20 - MCP server for building PocketBase apps with AI assistants. ![GitHub Repo stars](https://img.shields.io/github/stars/mrwyndham/pocketbase-mcp)
-* [pb-ext](https://github.com/magooney-loon/pb-ext) ⭐ 118 | 🐛 0 | 🌐 Go | 📅 2026-07-27 - Enhanced PocketBase server with monitoring, logging & API docs. ![GitHub Repo stars](https://img.shields.io/github/stars/magooney-loon/pb-ext)
+* [pocketbase-mcp](https://github.com/mrwyndham/pocketbase-mcp) ⭐ 157 | 🐛 2 | 🌐 TypeScript | 📅 2026-10-20 - MCP server for building PocketBase apps with AI assistants. ![GitHub Repo stars](https://img.shields.io/github/stars/mrwyndham/pocketbase-mcp)
+* [pb-ext](https://github.com/magooney-loon/pb-ext) ⭐ 119 | 🐛 0 | 🌐 Go | 📅 2026-07-27 - Enhanced PocketBase server with monitoring, logging & API docs. ![GitHub Repo stars](https://img.shields.io/github/stars/magooney-loon/pb-ext)
+* [PocketBlocks](https://github.com/pedrozadotdev/pocketblocks) ⭐ 107 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-26 - Openblocks low-code app builder integrated with PocketBase. ![GitHub Repo stars](https://img.shields.io/github/stars/pedrozadotdev/pocketblocks)
 * [refine-pocketbase](https://github.com/kruschid/refine-pocketbase) ⭐ 106 | 🐛 2 | 🌐 TypeScript | 📅 2026-04-07 - Data, auth and live providers for building refine apps on PocketBase. ![GitHub Repo stars](https://img.shields.io/github/stars/kruschid/refine-pocketbase)
-* [PocketBlocks](https://github.com/pedrozadotdev/pocketblocks) ⭐ 106 | 🐛 0 | 🌐 TypeScript | 📅 2025-11-26 - Openblocks low-code app builder integrated with PocketBase. ![GitHub Repo stars](https://img.shields.io/github/stars/pedrozadotdev/pocketblocks)
 * [pockethost.io](https://pockethost.io) - Pro PocketBase hosting. ![GitHub Repo stars](https://img.shields.io/github/stars/pockethost/pockethost)
 * [PocketBaseUML](https://pocketbase-uml.github.io/) - Generate UML diagrams from PocketBase databases. ![GitHub Repo stars](https://img.shields.io/github/stars/pocketbase-uml/pocketbase-uml.github.io)
 
@@ -111,7 +111,7 @@ PocketBase moved its repositories from GitHub to [ganigeorgiev.com](https://gani
 * [Fly.io](https://github.com/pocketbase/pocketbase/discussions/537) ⚠️ Archived - Guide to deploy for free in Fly.io.
 * [Coolify PocketBase images](https://github.com/coollabsio/pocketbase) ⭐ 91 | 🐛 0 | 🌐 Dockerfile | 📅 2026-11-09 - Unofficial Docker images for ARM and AMD. ![GitHub Repo stars](https://img.shields.io/github/stars/coollabsio/pocketbase)
 * [pb-deployer](https://github.com/magooney-loon/pb-deployer) ⭐ 51 | 🐛 0 | 🌐 Svelte | 📅 2026-06-20 - Automates the lifecycle of deploying PocketBase apps to production ![GitHub Repo stars](https://img.shields.io/github/stars/magooney-loon/pb-deployer)
-* [PBLauncher](https://github.com/user0608/pb_launcher) ⭐ 35 | 🐛 3 | 🌐 Go | 📅 2026-10-23 - Manage PocketBase instances — fast, lightweight, open source. ![GitHub Repo stars](https://img.shields.io/github/stars/user0608/pb_launcher)
+* [PBLauncher](https://github.com/user0608/pb_launcher) ⭐ 36 | 🐛 3 | 🌐 Go | 📅 2026-10-23 - Manage PocketBase instances — fast, lightweight, open source. ![GitHub Repo stars](https://img.shields.io/github/stars/user0608/pb_launcher)
 * [PocketBase on Dokku](https://github.com/blockshiftnetwork/dokku-pocketbase) ⭐ 25 | 🐛 1 | 🌐 Dockerfile | 📅 2025-06-05 - Deploy PocketBase instances on Dokku effortlessly. ![GitHub Repo stars](https://img.shields.io/github/stars/blockshiftnetwork/dokku-pocketbase)
 * [PocketBase Docker](https://github.com/kdpuvvadi/pocketbase) ⭐ 13 | 🐛 0 | 🌐 Dockerfile | 📅 2026-11-30 - Docker images supporting multiple architectures and updated with latest PocketBase releases. ![GitHub Repo stars](https://img.shields.io/github/stars/kdpuvvadi/pocketbase)
 * [AWS Lightsail](https://github.com/boustanihani/pocketbase-lightsail-hosting) ⭐ 3 | 🐛 0 | 🌐 Shell | 📅 2026-11-25 - Guide to deploy to AWS Lightsail.
@@ -120,18 +120,18 @@ PocketBase moved its repositories from GitHub to [ganigeorgiev.com](https://gani
 
 ## TypeScript tools
 
-* [astro-loader-pocketbase](https://github.com/pawcoding/astro-loader-pocketbase) ⭐ 63 | 🐛 13 | 🌐 TypeScript | 📅 2026-12-01 - Astro content loader that reads collections from the PocketBase API. ![GitHub Repo stars](https://img.shields.io/github/stars/pawcoding/astro-loader-pocketbase)
+* [astro-loader-pocketbase](https://github.com/pawcoding/astro-loader-pocketbase) ⭐ 63 | 🐛 12 | 🌐 TypeScript | 📅 2026-12-03 - Astro content loader that reads collections from the PocketBase API. ![GitHub Repo stars](https://img.shields.io/github/stars/pawcoding/astro-loader-pocketbase)
 * [pocketbase-query](https://github.com/emresandikci/pocketbase-query) ⭐ 61 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-01 - A TypeScript-based query builder designed to generate complex filter queries for PocketBase. It allows for easy construction of queries using various operators while maintaining a fluent and chainable API. ![GitHub Repo stars](https://img.shields.io/github/stars/emresandikci/pocketbase-query)
 * [pocketbase-schema-generator](https://github.com/satohshi/pocketbase-schema-generator) ⭐ 41 | 🐛 0 | 🌐 TypeScript | 📅 2025-12-29 - JS hook for automatically generating schema files. (Zod/TS interfaces) ![GitHub Repo stars](https://img.shields.io/github/stars/satohshi/pocketbase-schema-generator)
-* [pb-query](https://github.com/sergio9929/pb-query) ⭐ 40 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-14 - A flexible, strongly-typed query builder with useful helpers to simplify the querying process, featuring examples, documentation, and full autocompletion based on your schema, directly in the IDE. ![GitHub Repo stars](https://img.shields.io/github/stars/sergio9929/pb-query)
+* [pb-query](https://github.com/sergio9929/pb-query) ⭐ 41 | 🐛 3 | 🌐 TypeScript | 📅 2026-08-14 - A flexible, strongly-typed query builder with useful helpers to simplify the querying process, featuring examples, documentation, and full autocompletion based on your schema, directly in the IDE. ![GitHub Repo stars](https://img.shields.io/github/stars/sergio9929/pb-query)
 * [pocketbase-ts](https://github.com/satohshi/pocketbase-ts) ⭐ 37 | 🐛 2 | 🌐 TypeScript | 📅 2026-06-04 - SDK wrapper with more readable `options` syntax and full type-safety. ![GitHub Repo stars](https://img.shields.io/github/stars/satohshi/pocketbase-ts)
 * [pocketbase-jsvm](https://github.com/benallfree/pocketbase-jsvm) ⭐ 14 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-08 - JSVM typings. ![GitHub Repo stars](https://img.shields.io/github/stars/benallfree/pocketbase-jsvm)
-* [pbkit](https://github.com/Karnak19/pbkit) ⭐ 13 | 🐛 7 | 🌐 TypeScript | 📅 2026-10-11 - PocketBase code generation toolkit. Introspect your collections and generate fully typed TypeScript SDKs, with plugins for TanStack Query, Zod, and realtime. ![GitHub Repo stars](https://img.shields.io/github/stars/Karnak19/pbkit)
+* [pbkit](https://github.com/Karnak19/pbkit) ⭐ 14 | 🐛 7 | 🌐 TypeScript | 📅 2026-10-11 - PocketBase code generation toolkit. Introspect your collections and generate fully typed TypeScript SDKs, with plugins for TanStack Query, Zod, and realtime. ![GitHub Repo stars](https://img.shields.io/github/stars/Karnak19/pbkit)
 
 ## SQLite tools
 
 * [Marmot](https://github.com/maxpert/marmot) ⭐ 2,835 | 🐛 39 | 🌐 Go | 📅 2026-09-30 - A distributed SQLite replicator. ![GitHub Repo stars](https://img.shields.io/github/stars/maxpert/marmot)
-* [pocketbase-import](https://github.com/michal-kapala/pocketbase-import) ⭐ 68 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-27 - Import CSV and JSON data into PocketBase collections. ![GitHub Repo stars](https://img.shields.io/github/stars/michal-kapala/pocketbase-import)
+* [pocketbase-import](https://github.com/michal-kapala/pocketbase-import) ⭐ 69 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-27 - Import CSV and JSON data into PocketBase collections. ![GitHub Repo stars](https://img.shields.io/github/stars/michal-kapala/pocketbase-import)
 * [Litestream](https://litestream.io/) - Streaming SQLite replication. ![GitHub Repo stars](https://img.shields.io/github/stars/benbjohnson/litestream)
 
 ## Other tools
@@ -146,18 +146,18 @@ PocketBase moved its repositories from GitHub to [ganigeorgiev.com](https://gani
 
 ## Showcases
 
-* [UpSnap](https://github.com/seriousm4x/UpSnap) ⭐ 6,468 | 🐛 3 | 🌐 Go | 📅 2026-11-06 - A simple Wake-on-LAN web app written with SvelteKit, Go and PocketBase. ![GitHub Repo stars](https://img.shields.io/github/stars/seriousm4x/UpSnap)
-* [CheckCle](https://github.com/operacle/checkcle) ⭐ 3,334 | 🐛 91 | 🌐 Go | 📅 2026-07-17 - Self-hosted monitoring platform with uptime checks, distributed checks, incident tracking and alerts. ![GitHub Repo stars](https://img.shields.io/github/stars/operacle/checkcle)
-* [Dashwise](https://github.com/andreasmolnardev/dashwise) ⭐ 471 | 🐛 40 | 🌐 TypeScript | 📅 2026-12-01 - All-in-one homelab dashboard. ![GitHub Repo stars](https://img.shields.io/github/stars/andreasmolnardev/dashwise)
-* [Cially](https://github.com/cially/cially) ⭐ 217 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-02 - Analytics dashboard for Discord servers: member activity, engagement trends and statistics. ![GitHub Repo stars](https://img.shields.io/github/stars/cially/cially)
-* [OpenSOHO](https://github.com/rubenbe/opensoho) ⭐ 207 | 🐛 19 | 🌐 Go | 📅 2026-11-29 - OpenWISP alternative for managing a small number of OpenWrt network devices. ![GitHub Repo stars](https://img.shields.io/github/stars/rubenbe/opensoho)
+* [UpSnap](https://github.com/seriousm4x/UpSnap) ⭐ 6,472 | 🐛 3 | 🌐 Go | 📅 2026-11-06 - A simple Wake-on-LAN web app written with SvelteKit, Go and PocketBase. ![GitHub Repo stars](https://img.shields.io/github/stars/seriousm4x/UpSnap)
+* [CheckCle](https://github.com/operacle/checkcle) ⭐ 3,335 | 🐛 91 | 🌐 Go | 📅 2026-07-17 - Self-hosted monitoring platform with uptime checks, distributed checks, incident tracking and alerts. ![GitHub Repo stars](https://img.shields.io/github/stars/operacle/checkcle)
+* [Dashwise](https://github.com/andreasmolnardev/dashwise) ⭐ 471 | 🐛 41 | 🌐 TypeScript | 📅 2026-12-01 - All-in-one homelab dashboard. ![GitHub Repo stars](https://img.shields.io/github/stars/andreasmolnardev/dashwise)
+* [Cially](https://github.com/cially/cially) ⭐ 217 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-03 - Analytics dashboard for Discord servers: member activity, engagement trends and statistics. ![GitHub Repo stars](https://img.shields.io/github/stars/cially/cially)
+* [OpenSOHO](https://github.com/rubenbe/opensoho) ⭐ 208 | 🐛 19 | 🌐 Go | 📅 2026-11-29 - OpenWISP alternative for managing a small number of OpenWrt network devices. ![GitHub Repo stars](https://img.shields.io/github/stars/rubenbe/opensoho)
 * [Realtime Blog](https://github.com/rajesh6161/pbRealtimeBlog) ⭐ 31 | 🐛 3 | 🌐 TypeScript | 📅 2025-05-05 - A React-based realtime blog demo. ![GitHub Repo stars](https://img.shields.io/github/stars/rajesh6161/pbRealtimeBlog)
 * [Adnexos](https://github.com/tametsi/adnexos) ⭐ 29 | 🐛 3 | 🌐 Go | 📅 2026-05-31 - Self-hostable expense-splitter on the web. ![GitHub Repo stars](https://img.shields.io/github/stars/tametsi/adnexos)
 * [PocketChat](https://github.com/PocketTogether/pocket-chat) ⭐ 27 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-20 - A real-time chat platform built with PocketBase and Vue3, supporting OAuth, notifications, PWA, file/image sharing, permissions, and more. ![GitHub Repo stars](https://img.shields.io/github/stars/PocketTogether/pocket-chat)
 * [Facet](https://github.com/jesposito/Facet) ⭐ 22 | 🐛 0 | 🌐 Svelte | 📅 2026-11-29 - Self-hostable personal profile and portfolio platform built on PocketBase and Svelte, and the open-source core of the [Facet Cloud](https://get-facet.com) creator platform. ![GitHub Repo stars](https://img.shields.io/github/stars/jesposito/Facet)
 * [pocketbase-libsql](https://github.com/cobeo2004/pocketbase-libsql) ⭐ 18 | 🐛 0 | 🌐 HTML | 📅 2025-07-25 - Scaling Pocketbase with LibSQL and sqld - a Proof Of Concept ![GitHub Repo stars](https://img.shields.io/github/stars/cobeo2004/pocketbase-libsql)
+* [Chirkle](https://github.com/border-radius/chirkle) ⭐ 15 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-02 - Ultra-light, self-hosted messenger on a PocketBase server, with federation between instances and lightweight web and Android clients. ![GitHub Repo stars](https://img.shields.io/github/stars/border-radius/chirkle)
 * [JustJot](https://justjot.app) - A keyboard-first note-taking full-featured Progressive Web App. [frontend repo](https://github.com/JunoNgx/justjot-frontend) ⭐ 15 | 🐛 2 | 🌐 TypeScript | 📅 2026-03-27 / [backend repo](https://github.com/JunoNgx/justjot-backend) ⭐ 12 | 🐛 0 | 🌐 JavaScript | 📅 2026-03-27 ![GitHub Repo stars](https://img.shields.io/github/stars/JunoNgx/justjot-backend)
-* [Chirkle](https://github.com/border-radius/chirkle) ⭐ 14 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-01 - Ultra-light, self-hosted messenger on a PocketBase server, with federation between instances and lightweight web and Android clients. ![GitHub Repo stars](https://img.shields.io/github/stars/border-radius/chirkle)
 * [STJÓRNA](https://github.com/secanis/stjorna) ⭐ 4 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-01 - Multi-tenant product and catalogue management built on PocketBase, with roles, SSO, an S3-backed media library and a read-only REST API for storefronts. ![GitHub Repo stars](https://img.shields.io/github/stars/secanis/stjorna)
 * [Beszel](https://beszel.dev) - Lightweight server monitoring with historical data, Docker stats and alerts; its hub is built on PocketBase. ![GitHub Repo stars](https://img.shields.io/github/stars/henrygd/beszel)
 * [wanderer](https://wanderer.to) - Self-hosted trail database for saving and planning hikes. ![GitHub Repo stars](https://img.shields.io/github/stars/open-wanderer/wanderer)
@@ -200,4 +200,4 @@ Archived, or no commits in the last two years. They may not work with current Po
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._

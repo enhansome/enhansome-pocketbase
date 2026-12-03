@@ -125,7 +125,7 @@
             "id": 582984879,
             "language": "Svelte",
             "license": "MIT",
-            "last_commit": "2026-12-01T00:30:16Z",
+            "last_commit": "2026-12-02T22:38:06Z",
             "open_issues": 16,
             "owner": "jianyuan",
             "repo": "pocketbase-sveltekit-auth",
@@ -180,7 +180,7 @@
             "open_issues": 2,
             "owner": "mrwyndham",
             "repo": "pocketbase-mcp",
-            "stars": 156,
+            "stars": 157,
             "topics": [
               "mcp-server",
               "pocketbase"
@@ -204,7 +204,7 @@
             "open_issues": 0,
             "owner": "magooney-loon",
             "repo": "pb-ext",
-            "stars": 118,
+            "stars": 119,
             "topics": [
               "analytics",
               "openapi",
@@ -214,6 +214,43 @@
             ]
           },
           "first_seen": "2026-08-28T20:48:51.192Z"
+        },
+        {
+          "node_type": "item",
+          "title": "PocketBlocks",
+          "description": "Openblocks low-code app builder integrated with PocketBase.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Integration between Openblocks and Pocketbase.",
+            "homepage": "https://pocketblocks.pedroza.dev",
+            "id": 696537185,
+            "language": "TypeScript",
+            "license": "AGPL-3.0",
+            "last_commit": "2025-11-26T14:33:58Z",
+            "open_issues": 0,
+            "owner": "pedrozadotdev",
+            "repo": "pocketblocks",
+            "stars": 107,
+            "topics": [
+              "docker",
+              "internal-applications",
+              "internal-project",
+              "internal-tool",
+              "internal-tools",
+              "javascript",
+              "low-code",
+              "low-code-development-platform",
+              "low-code-framework",
+              "no-code",
+              "pocketbase",
+              "reactjs",
+              "self-hosted",
+              "typescript",
+              "web-development-tools"
+            ]
+          },
+          "first_seen": "2026-11-20T17:42:12.053Z"
         },
         {
           "node_type": "item",
@@ -236,43 +273,6 @@
               "pocketbase",
               "refine",
               "refinedev"
-            ]
-          },
-          "first_seen": "2026-11-20T17:42:12.053Z"
-        },
-        {
-          "node_type": "item",
-          "title": "PocketBlocks",
-          "description": "Openblocks low-code app builder integrated with PocketBase.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Integration between Openblocks and Pocketbase.",
-            "homepage": "https://pocketblocks.pedroza.dev",
-            "id": 696537185,
-            "language": "TypeScript",
-            "license": "AGPL-3.0",
-            "last_commit": "2025-11-26T14:33:58Z",
-            "open_issues": 0,
-            "owner": "pedrozadotdev",
-            "repo": "pocketblocks",
-            "stars": 106,
-            "topics": [
-              "docker",
-              "internal-applications",
-              "internal-project",
-              "internal-tool",
-              "internal-tools",
-              "javascript",
-              "low-code",
-              "low-code-development-platform",
-              "low-code-framework",
-              "no-code",
-              "pocketbase",
-              "reactjs",
-              "self-hosted",
-              "typescript",
-              "web-development-tools"
             ]
           },
           "first_seen": "2026-11-20T17:42:12.053Z"
@@ -843,7 +843,7 @@
             "open_issues": 1,
             "owner": "pocketbase",
             "repo": "pocketbase",
-            "stars": 61619,
+            "stars": 61632,
             "topics": [
               "authentication",
               "backend",
@@ -869,7 +869,7 @@
             "open_issues": 1,
             "owner": "pocketbase",
             "repo": "pocketbase",
-            "stars": 61619,
+            "stars": 61632,
             "topics": [
               "authentication",
               "backend",
@@ -946,7 +946,7 @@
             "open_issues": 3,
             "owner": "user0608",
             "repo": "pb_launcher",
-            "stars": 35,
+            "stars": 36,
             "topics": [
               "firebase",
               "pocketbase",
@@ -1070,8 +1070,8 @@
             "id": 861250895,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T03:41:05Z",
-            "open_issues": 13,
+            "last_commit": "2026-12-03T09:31:50Z",
+            "open_issues": 12,
             "owner": "pawcoding",
             "repo": "astro-loader-pocketbase",
             "stars": 63,
@@ -1151,7 +1151,7 @@
             "open_issues": 3,
             "owner": "sergio9929",
             "repo": "pb-query",
-            "stars": 40,
+            "stars": 41,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:51.192Z"
@@ -1217,7 +1217,7 @@
             "open_issues": 7,
             "owner": "Karnak19",
             "repo": "pbkit",
-            "stars": 13,
+            "stars": 14,
             "topics": []
           },
           "first_seen": "2026-08-28T20:48:51.192Z"
@@ -1271,7 +1271,7 @@
             "open_issues": 0,
             "owner": "michal-kapala",
             "repo": "pocketbase-import",
-            "stars": 68,
+            "stars": 69,
             "topics": [
               "data-import",
               "pocketbase"
@@ -1440,7 +1440,7 @@
             "open_issues": 3,
             "owner": "seriousm4x",
             "repo": "UpSnap",
-            "stars": 6468,
+            "stars": 6472,
             "topics": [
               "golang",
               "pocketbase",
@@ -1467,7 +1467,7 @@
             "open_issues": 91,
             "owner": "operacle",
             "repo": "checkcle",
-            "stars": 3334,
+            "stars": 3335,
             "topics": [
               "alternative",
               "api",
@@ -1503,7 +1503,7 @@
             "language": "TypeScript",
             "license": "GPL-3.0",
             "last_commit": "2026-12-01T21:55:54Z",
-            "open_issues": 40,
+            "open_issues": 41,
             "owner": "andreasmolnardev",
             "repo": "dashwise",
             "stars": 471,
@@ -1530,7 +1530,7 @@
             "id": 952953389,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-02T06:27:49Z",
+            "last_commit": "2026-12-03T06:46:31Z",
             "open_issues": 15,
             "owner": "cially",
             "repo": "cially",
@@ -1569,7 +1569,7 @@
             "open_issues": 19,
             "owner": "rubenbe",
             "repo": "opensoho",
-            "stars": 207,
+            "stars": 208,
             "topics": [
               "capsman",
               "openwisp",
@@ -1727,33 +1727,6 @@
         },
         {
           "node_type": "item",
-          "title": "JustJot",
-          "description": "A keyboard-first note-taking full-featured Progressive Web App. frontend repo / backend repo",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Frontend for JustJot, a keyboard-first note-taking PWA",
-            "homepage": "https://justjot.app",
-            "id": 766522230,
-            "language": "TypeScript",
-            "license": "MIT",
-            "last_commit": "2026-03-27T11:55:39Z",
-            "open_issues": 2,
-            "owner": "JunoNgx",
-            "repo": "justjot-frontend",
-            "stars": 15,
-            "topics": [
-              "frontend",
-              "notes-app",
-              "productivity",
-              "progressive-web-app",
-              "react"
-            ]
-          },
-          "first_seen": "2026-08-28T20:48:51.192Z"
-        },
-        {
-          "node_type": "item",
           "title": "Chirkle",
           "description": "Ultra-light, self-hosted messenger on a PocketBase server, with federation between instances and lightweight web and Android clients.",
           "children": [],
@@ -1764,11 +1737,11 @@
             "id": 1414221040,
             "language": "TypeScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-01T21:15:19Z",
+            "last_commit": "2026-12-02T09:56:20Z",
             "open_issues": 0,
             "owner": "border-radius",
             "repo": "chirkle",
-            "stars": 14,
+            "stars": 15,
             "topics": [
               "android",
               "chat",
@@ -1793,6 +1766,33 @@
             ]
           },
           "first_seen": "2026-11-16T19:29:29.457Z"
+        },
+        {
+          "node_type": "item",
+          "title": "JustJot",
+          "description": "A keyboard-first note-taking full-featured Progressive Web App. frontend repo / backend repo",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Frontend for JustJot, a keyboard-first note-taking PWA",
+            "homepage": "https://justjot.app",
+            "id": 766522230,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-03-27T11:55:39Z",
+            "open_issues": 2,
+            "owner": "JunoNgx",
+            "repo": "justjot-frontend",
+            "stars": 15,
+            "topics": [
+              "frontend",
+              "notes-app",
+              "productivity",
+              "progressive-web-app",
+              "react"
+            ]
+          },
+          "first_seen": "2026-08-28T20:48:51.192Z"
         },
         {
           "node_type": "item",
@@ -2405,7 +2405,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:46:42.992Z",
+    "last_updated": "2026-12-03T11:16:14.518Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of PocketBase community resources.",
@@ -2417,7 +2417,7 @@
       "open_issues": 0,
       "owner": "benallfree",
       "repo": "awesome-pocketbase",
-      "stars": 1214,
+      "stars": 1213,
       "topics": [
         "awesome",
         "awesome-list",
